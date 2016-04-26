@@ -4,6 +4,8 @@ Aktualisierungen, Refactoring & Fixes
 - In- & Output Pins für zusammengefasst Komponenten
 - Löschen von Custom Curcuits
 - Snap to Grid für Wires
+- Fix Help / About 
+- Fix XML Output
 - Stepping Simulation auf Morpic's stepping system
 
 Design Verbesserungen
@@ -17,6 +19,7 @@ Neue Features
 - Multi-Language Support
 - Konfigurierbare Komponenten (z.B. über Rechtsklick-Menu)
 - Scrollable Grid Panel
+- Export als Bild
 
 Neue Komponenten
 ----------------
