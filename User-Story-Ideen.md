@@ -6,6 +6,9 @@ Aktualisierungen, Refactoring & Fixes
 - Snap to Grid für Wires
 - Stepping Simulation auf Morpic's stepping system
 
+Design Verbesserungen
+-------------------------------------
+- keine Buttons/Panels abgeschnitten
 
 Neue Features
 -------------
