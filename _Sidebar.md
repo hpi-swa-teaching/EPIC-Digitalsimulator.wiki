@@ -6,4 +6,4 @@ EPIC-Digitalsimulator
 Diskussion
 ----------
 
-- [[User Storie Ideen]]
+- [[User Story Ideen]]
