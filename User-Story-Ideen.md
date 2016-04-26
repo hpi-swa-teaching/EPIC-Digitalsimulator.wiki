@@ -6,6 +6,7 @@ Aktualisierungen, Refactoring & Fixes
 - Snap to Grid für Wires
 - Fix Help / About 
 - Fix XML Output
+- Scrollable Komponenten Liste
 - Stepping Simulation auf Morpic's stepping system
 
 Design Verbesserungen
