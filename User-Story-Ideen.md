@@ -1,5 +1,5 @@
 Aktualisierungen, Refactoring & Fixes
-.....................................
+-------------------------------------
 - TravisCI Integration aktualisieren
 - In- & Output Pins für zusammengefasst Komponenten
 - Löschen von Custom Curcuits
