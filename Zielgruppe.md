@@ -1,4 +1,4 @@
-- Kunde (Tutor, SWT-Lehrstuhl)
+- Kunde (Jonas, SWT-Lehrstuhl)
 - GDS Lehrstuhl
 - Studenten (Informatik)
 - Schüler (Informatik)
