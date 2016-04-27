@@ -1,4 +1,5 @@
-EPIC-Digitalsimulator
+EPIC
+Digitalsimulator
 =====================
 
 - **[[Home]]**
