@@ -1,6 +1,6 @@
 Aktualisierungen, Refactoring & Fixes
 -------------------------------------
-- TravisCI Integration aktualisieren
+- ~~TravisCI Integration aktualisieren~~
 - In- & Output Pins für zusammengefasst Komponenten
 - Löschen von Custom Curcuits
 - Fix Help / About 
