@@ -6,7 +6,7 @@
 
 Extreme Programming
 -------------------
-- [[User Story Bewertungssytem]]
+- [[Bewertungssytem]]
 
 Diskussion
 ----------
