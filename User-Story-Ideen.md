@@ -1,10 +1,15 @@
 Aktualisierungen, Refactoring & Fixes
 -------------------------------------
-- ~~TravisCI Integration aktualisieren~~
-- In- & Output Pins für zusammengefasst Komponenten
-- Löschen von Custom Curcuits
 - Fix Help / About 
 - Fix XML Output
+- Fix Minimize
+
+
+Refactoring & Aktualisierungen
+------------------------------
+- ~~TravisCI Integration aktualisieren~~
+- In- & Output Pins für zusammengefasst Komponenten überarbeiten
+- Löschen von Custom Curcuits
 - Stepping Simulation auf Morpic's stepping system
 
 UI Verbesserungen
