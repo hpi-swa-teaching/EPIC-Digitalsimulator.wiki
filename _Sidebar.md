@@ -7,6 +7,7 @@ Workflow
 --------
 
 - [[Anleitung Mergen]]
+- [[Naming Schemes]]
 
 Extreme Programming
 -------------------
