@@ -1,1 +1,4 @@
-lorem ipsum
+Branch names
+------------
+
+- `feature<issue#>`
