@@ -6,7 +6,7 @@
 Workflow
 --------
 
-- [[Merge-Anleitung]]
+- [[Anleitung Mergen]]
 
 Extreme Programming
 -------------------
