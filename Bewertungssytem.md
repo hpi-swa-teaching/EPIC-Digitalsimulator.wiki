@@ -4,6 +4,6 @@ Die Cookies entsprechend dabei dem Zeitaufwand zur Bearbeitung der User Storie. 
 
 ~~Mit der Anzahl der CookieMonster wird die Priorität der User Stories bewertet. Auch wenn ein CookieMonster allein viele Cookies futtern kann, können es 2 Cookiemonster noch etwas schneller. Die höchste Anzahl an CookieMonstern die eine User Storie aufressen können, liegt bei *4*. Besitzt eine Storie keine Priorität gibt es *kein CookieMonster*.~~
 
-**TL;DR** Cookies = Zeitaufwand [0, ∞]; ~~Cookiemonster = Priorität[0, 4]~~
+**TL;DR** Cookies = Zeitaufwand [0, 20]; ~~Cookiemonster = Priorität[0, 4]~~
 
 Update: Der Kunde ist das CookieMonster
