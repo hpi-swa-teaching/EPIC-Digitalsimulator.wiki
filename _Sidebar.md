@@ -12,7 +12,7 @@ Workflow
 Extreme Programming
 -------------------
 
-- [[Bewertungssytem]]
+- [[Bewertungssystem]]
 
 Diskussion
 ----------
