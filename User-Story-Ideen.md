@@ -7,7 +7,7 @@ Aktualisierungen, Refactoring & Fixes
 
 Refactoring & Aktualisierungen
 ------------------------------
-- ~~TravisCI Integration aktualisieren~~
+- TravisCI Integration aktualisieren ✓
 - In- & Output Pins für zusammengefasst Komponenten überarbeiten
 - Löschen von Custom Curcuits
 - Stepping Simulation auf Morpic's stepping system
