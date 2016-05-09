@@ -1,8 +1,8 @@
 Aktualisierungen, Refactoring & Fixes
 -------------------------------------
-- Fix Help / About 
-- Fix XML Output
-- Fix Minimize
+- Fix Help / About ✓
+- Fix XML Output ✓
+- Fix Minimize ✓
 
 
 Refactoring & Aktualisierungen
@@ -26,6 +26,7 @@ Neue Features
 - Multi-Language Support
 - Konfigurierbare Komponenten (z.B. über Rechtsklick-Menu)
 - Export als Bild
+- Arbeitsfläche zoomable
 
 Neue Komponenten
 ----------------
