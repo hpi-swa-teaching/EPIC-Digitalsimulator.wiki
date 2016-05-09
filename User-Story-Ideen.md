@@ -19,6 +19,7 @@ UI Verbesserungen
 - Scrollable Komponenten Liste
 - Snap to Grid für Wires
 - Scrollable Grid Panel
+- Zoomable Grid Panel
 
 Neue Features
 -------------
@@ -26,7 +27,6 @@ Neue Features
 - Multi-Language Support
 - Konfigurierbare Komponenten (z.B. über Rechtsklick-Menu)
 - Export als Bild
-- Arbeitsfläche zoomable
 
 Neue Komponenten
 ----------------
