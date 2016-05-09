@@ -1,6 +1,9 @@
 Erkenntnisse:
 
-- wegen Pfingsten zwei Wochen
+- Abnahme super (zeigen, nicht Code erklären)
+- wegen Pfingsten zwei Wochen bis zum nächsten Treffen
+- über XP Praktiken informieren sobald bekannt
+- eigentlich mehr Kommunikation, bei uns aber grad nicht nötig
 
 Ausgewählte User Stories (12 Kekse á zwei Wochen):
 
