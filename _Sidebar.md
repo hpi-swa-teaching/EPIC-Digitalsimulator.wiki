@@ -8,6 +8,7 @@ Workflow
 
 - [[Anleitung Mergen]]
 - [[Naming Schemes]]
+- [[XP Praktiken]]
 
 Extreme Programming
 -------------------
