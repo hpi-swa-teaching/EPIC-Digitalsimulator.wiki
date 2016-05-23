@@ -2,6 +2,7 @@ Erkenntnisse:
 
 - repository umgestellt, nicht mehr auf master pushen
 - zweite Praktik gewählt: small releases
+- Kekse pro Woche von 6 auf 8 erhöht
 
 
 Ausgewählte User Stories (8 Kekse á eine Wochen):
