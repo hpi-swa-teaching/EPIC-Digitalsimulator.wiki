@@ -1,5 +1,8 @@
 Erkenntnisse:
 
+- repository umgestellt, nicht mehr auf master pushen
+- zweite Praktik gewählt: small releases
+
 
 Ausgewählte User Stories (8 Kekse á eine Wochen):
 
