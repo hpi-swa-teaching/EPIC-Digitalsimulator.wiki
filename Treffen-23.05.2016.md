@@ -1,1 +1,7 @@
 Erkenntnisse:
+
+
+Ausgewählte User Stories (8 Kekse á eine Wochen):
+
+- 13 In-Program Docu (4 Cookies)
+- 09 Add Name of the Components as Labels (4 Cookies)
