@@ -2,6 +2,4 @@ Vorgegeben:
 - Refactoring
 
 Gewählt:
-- ???
-
-(Zusätzlich:)
+- Small releases
