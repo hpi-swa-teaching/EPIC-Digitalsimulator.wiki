@@ -1,7 +1,7 @@
 ```smalltalk
 |packages installString zip|
 
-packages := { 'EPIC-Core'. 'EPIC-GUI'. 'EPIC-LockDown'. 'EPIC-Main'. 'EPIC-Serialization'. 'EPIC-Simulation'. 'EPIC-Test'. 'BaselineOfEPIC' } asOrderedCollection.
+packages := { 'EPIC-Core'. 'EPIC-GUI'. 'EPIC-LockDown'. 'EPIC-Main'. 'EPIC-Serialization'. 'EPIC-Simulation'. 'EPIC-Test'. 'BaselineOfEPIC'. 'EPIC-Documentation' } asOrderedCollection.
 
 zip := ZipArchive new.
 installString := ''.
