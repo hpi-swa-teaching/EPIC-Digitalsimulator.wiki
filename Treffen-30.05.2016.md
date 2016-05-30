@@ -1,6 +1,6 @@
 Erkenntnisse:
 
-- Werte als Prinzipien als Praktiken
+- Werte <=> Prinzipien <=> Praktiken
 - Vortrag nicht vergessen
 
 Ausgewählte User Stories (9 Kekse á eine Woche):
