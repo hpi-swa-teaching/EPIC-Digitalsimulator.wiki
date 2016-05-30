@@ -8,6 +8,7 @@ Workflow
 
 - [[Anleitung Mergen]]
 - [[Create .sar file]]
+- [[Coding Standards]]
 - [[Naming Schemes]]
 - [[XP Praktiken]]
 
