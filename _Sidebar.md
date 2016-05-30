@@ -27,3 +27,4 @@ Treffen
 - [[Treffen 02.05.2016]]
 - [[Treffen 09.05.2016]]
 - [[Treffen 23.05.2016]]
+- [[Treffen 30.05.2016]]
