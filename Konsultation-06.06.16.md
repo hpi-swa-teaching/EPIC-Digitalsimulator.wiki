@@ -1,5 +1,5 @@
 generell
-___________
+-----------
 - Seitennummern
 - User Stories vor Architektur
 - Issue "Infos aus Dateien laden" ist evtl hinfällig, translate nutzen
