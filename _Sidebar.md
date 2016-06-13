@@ -31,3 +31,4 @@ Treffen
 - [[Treffen 30.05.2016]]
 - [[Konsultation 06.06.2016]]
 - [[Treffen 06.06.2016]]
+- [[Treffen 13.06.2016]]
