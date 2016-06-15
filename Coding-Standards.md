@@ -9,3 +9,5 @@ exampleMethod
         each doStuff ].
     ^ example
 ```
+Übernommen aus vorhandenen Code:
+- keine Leezeile nach Methodensignatur
