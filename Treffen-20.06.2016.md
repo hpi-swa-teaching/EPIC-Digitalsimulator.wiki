@@ -6,5 +6,5 @@ Erkenntnisse:
 
 Ausgewählte User Stories (8 Kekse á eine Woche):
 
-- Spike: wie übersetzt man in Squeak (2 Cookies)
+- 33 Spike: wie übersetzt man in Squeak (2 Cookies)
 - 15 Komponenten konfigurierbar (6 Cookies)
