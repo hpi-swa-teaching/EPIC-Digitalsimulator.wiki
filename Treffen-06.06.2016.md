@@ -1,7 +1,7 @@
 Erkenntnisse:
 
 - wegen Zeit Doku nicht fertig, Issue dazu um readme erweitert erweitert
-- Vortag mit Konsultationsfeedback überarbeiten, nächstes mal Tutor zeigen
+- Vortrag mit Konsultationsfeedback überarbeiten, nächstes mal Tutor zeigen
 - weiterhin zufrieden, caffeinated
 
 Ausgewählte User Stories (8 Kekse á eine Woche):
