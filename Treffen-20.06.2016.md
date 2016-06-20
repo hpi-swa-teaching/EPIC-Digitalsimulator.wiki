@@ -2,7 +2,7 @@ Erkenntnisse:
 
 - nächster Release heißt "Amazed"
 - Abnahme erfolgreich
-- wir machen Spike
+- wir machen Spike (Erkenntnisse dazu im Issue sammeln)
 
 Ausgewählte User Stories (8 Kekse á eine Woche):
 
