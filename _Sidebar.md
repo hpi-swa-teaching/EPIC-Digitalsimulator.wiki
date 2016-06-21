@@ -11,6 +11,7 @@ Workflow
 - [[Coding Standards]]
 - [[Naming Schemes]]
 - [[XP Praktiken]]
+- [[Anpassungen]]
 
 Extreme Programming
 -------------------
