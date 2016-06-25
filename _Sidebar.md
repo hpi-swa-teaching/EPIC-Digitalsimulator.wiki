@@ -12,6 +12,7 @@ Workflow
 - [[Naming Schemes]]
 - [[XP Praktiken]]
 - [[Anpassungen]]
+- [[Localization]]
 
 Extreme Programming
 -------------------
