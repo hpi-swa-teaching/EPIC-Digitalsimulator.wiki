@@ -1,1 +1,8 @@
-lorem ipsum
+(WIP)
+
+- Klassen für Lokalisierung ist vor allem im Paket `System-Localization`
+- einzelne Strings können theoretisch über `'lorem ipsum' translated` in die jeweilige, gerade aktive Sprache übersetzt werden
+- Exporter/Importer für GetText-Dateien (siehe https://de.wikipedia.org/wiki/GNU_gettext) unter `GetText-Editor`
+- in Klasse Locale kann theoretisch über `currentPlatform` die derzeitige Sprache abgefragt werden, die gibt aber nur die Standardsprache zurück
+- -> ![determineLocale](http://i.imgur.com/2jl5vml.png)
+- `LanguageEditor` kann theoretisch genutzt werden, um einzelne Strings zu übersetzen, startet aber noch mit der Fehlermeldung, dass `InternalTranslator` noch nicht initialisiert sei...
