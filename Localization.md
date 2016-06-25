@@ -6,3 +6,4 @@
 - in Klasse Locale kann theoretisch über `currentPlatform` die derzeitige Sprache abgefragt werden, die gibt aber nur die Standardsprache zurück
 - -> ![determineLocale](http://i.imgur.com/2jl5vml.png)
 - `LanguageEditor` kann theoretisch genutzt werden, um einzelne Strings zu übersetzen, startet aber noch mit der Fehlermeldung, dass `InternalTranslator` noch nicht initialisiert sei...
+- derzeitige Sprache kann über `Locale switchTo: (Locale isoLanguage: 'de')` gesetzt werden
