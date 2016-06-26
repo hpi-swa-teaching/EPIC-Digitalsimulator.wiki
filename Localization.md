@@ -10,3 +10,4 @@
 - Ordner für jeweilige Sprachen können theoretisch über `InternalTranslator directoryForLanguage: 'de' country: nil create: true` abgefragt (und bei Bedarf angelegt) werden (gibt man jedoch einen Wert für `country` an oder versucht das Anlegen über `directoryForLocaleID:create:`, so erhält man einen NullPointerException, weil Fehler im Quellcode...)
 - -> ![fehrlerhafter Code](http://imgur.com/boejh8k.png)
 - -> (ist `isoCountry` nicht `nil`, dann wird `languageDir` nicht initialisiert...)
+- Ablage der Sprachdateien eigentlich über `Contents/Resources/prefs/locale/{de,...}`
