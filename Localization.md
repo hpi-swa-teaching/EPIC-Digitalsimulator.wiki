@@ -7,3 +7,4 @@
 - -> ![determineLocale](http://i.imgur.com/2jl5vml.png)
 - `LanguageEditor` kann theoretisch genutzt werden, um einzelne Strings zu übersetzen, startet aber noch mit der Fehlermeldung, dass `InternalTranslator` noch nicht initialisiert sei...
 - derzeitige Sprache kann über `Locale switchTo: (Locale isoLanguage: 'de')` gesetzt werden
+- Ordner für jeweilige Sprachen können theoretisch über `InternalTranslator directoryForLanguage: 'de' country: nil create: true` abgefragt (und bei Bedarf angelegt) werden (gibt man jedoch einen Wert für `country` an oder versucht das Anlegen über `directoryForLocaleID:create:`, so erhält man einen NullPointerException, weil Fehler im Quellcode...)
