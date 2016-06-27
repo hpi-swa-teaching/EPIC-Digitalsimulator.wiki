@@ -5,6 +5,7 @@ Erkenntnisse:
 - wir machen nochmal Spike, diesmal zu Input/Output, damit MUX/DEMUX konfigurierbar (Erkenntnisse dazu im Issue sammeln)
 - translation in Squeak funktioniert teilweise noch nicht, macht auch nicht genau was wir wollen, deswegen entfällt translation
 - er hat einen Bienchenstempel, mit den er User Stories auf Karten stempeln könnte
+- SVG support for all styles was added as part of refactoring, but can still be improved
 
 Ausgewählte User Stories (8 Kekse á eine Woche):
 
