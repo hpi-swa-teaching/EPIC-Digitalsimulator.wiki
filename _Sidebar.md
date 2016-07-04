@@ -27,13 +27,4 @@ Diskussion
 
 Treffen
 -------
-- [[Treffen 02.05.2016]]
-- [[Treffen 09.05.2016]]
-- [[Treffen 23.05.2016]]
-- [[Treffen 30.05.2016]]
-- [[Konsultation 06.06.2016]]
-- [[Treffen 06.06.2016]]
-- [[Treffen 13.06.2016]]
-- [[Treffen 20.06.2016]]
-- [[Treffen 27.06.2016]]
-- [[Treffen 04.07.2016]]
+- [[Treffen SoSe 2016]]
