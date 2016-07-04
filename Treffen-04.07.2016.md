@@ -10,6 +10,7 @@ Erkenntnisse:
 - rumprobieren! experimentieren! reflektieren! für uns, nicht verlangt
 - Buch ausleihbar
 - neuer Release: Exhausted
+- nächste Woche: Astonished
 
 Ausgewählte User Stories (8 Kekse á eine Woche):
 
