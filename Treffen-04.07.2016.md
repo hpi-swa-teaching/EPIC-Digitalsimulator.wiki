@@ -9,6 +9,7 @@ Erkenntnisse:
 - zusätzlicher Wert: Quality of Life
 - rumprobieren! experimentieren! reflektieren! für uns, nicht verlangt
 - Buch ausleihbar
+- neuer Release: Exhausted
 
 Ausgewählte User Stories (8 Kekse á eine Woche):
 
