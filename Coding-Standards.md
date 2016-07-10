@@ -11,5 +11,6 @@ exampleMethod
 ```
 Übernommen aus vorhandenen Code:
 - keine Leezeile nach Methodensignatur
+
 Neu eingeführt:
 - Kommentare in Englisch
