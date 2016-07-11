@@ -1,6 +1,6 @@
 Erkenntnisse:
 
-- Lennard als Ersatztutor (weil BachelorProjekt)
+- Lennard als Ersatztutor (weil BachelorProjekt), Issues super
 - nächster Release flabbergasted
 - letze Woche mit "richtigen" User Stories, nächste Woche Abgabe (refactoring, bugs)
 
