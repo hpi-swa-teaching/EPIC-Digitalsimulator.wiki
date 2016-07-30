@@ -2,6 +2,7 @@
 #Digitalsimulator
 
 - **[[Home]]**
+- [[Architecture Overview]]
 
 Workflow
 --------
