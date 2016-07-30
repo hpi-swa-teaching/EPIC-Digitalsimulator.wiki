@@ -1,4 +1,4 @@
 Welcome to the EPIC-Digitalsimulator Wiki Page!
 
 
-![](https://raw.githubusercontent.com/HPI-SWA-Teaching/EPIC-Digitalsimulator/developer/img/epic_logo.svg)
+![](http://blblblu.de/epic-presentation/img/epic_logo_02_black.svg)
